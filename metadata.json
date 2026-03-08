@@ -1,0 +1,7 @@
+{
+  "name": "Arogya AI Healthcare",
+  "description": "AI-powered healthcare assistant for Mumbai residents, featuring symptom analysis, provider search, and insurance checks.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
